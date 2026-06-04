@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.7"
+  version: "0.3.1"
 
 package:
   name: pyhydrophone
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyhydrophone/pyhydrophone-${{ version }}.tar.gz
-  sha256: 5d99925fa67d7f5c42397418a309d17abd59f6cf6918f6a02081fd883c6a9681
+  sha256: 57ff521bd799229ad8c4063fe7366548507f5c6564d100301d27abd2cbd5bf79
 
 build:
   number: 0
@@ -19,26 +19,15 @@ build:
 requirements:
   host:
     - python ${{ python_min }}.*
-    - poetry >=0.12
     - poetry-core
     - pip
   run:
     - python >=${{ python_min }}
     - pandas >=2.0.2,<3.0.0
     - requests >=2.31.0,<3.0.0
-    - scipy 1.10.0.*
     - pysoundfile >=0.12.1,<0.13.0
-    - coverage >=7.2.5,<8.0.0
-    - pytest >=7.3.1,<8.0.0
-    - pytest-cov >=4.1.0,<5.0.0
-    - python-dotenv >=1.0.0,<2.0.0
-    - pyyaml >=6.0,<7.0
-  run_constraints:
-    - pyyaml >=6.0.0,<7.0.0
-    - pytest >=7.3.1,<8.0.0
-    - coverage >=7.2.5,<8.0.0
-    - python-dotenv >=1.0.0,<2.0.0
-    - pytest-cov >=4.1.0,<5.0.0
+    - openpyxl >=3.1.2,<4.0.0
+    - scipy 1.13.1.*
 
 tests:
   - python:
