@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.7"
+  version: "0.3.1"
 
 package:
   name: pyhydrophone
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyhydrophone/pyhydrophone-${{ version }}.tar.gz
-  sha256: 5d99925fa67d7f5c42397418a309d17abd59f6cf6918f6a02081fd883c6a9681
+  sha256: 57ff521bd799229ad8c4063fe7366548507f5c6564d100301d27abd2cbd5bf79
 
 build:
   number: 0
